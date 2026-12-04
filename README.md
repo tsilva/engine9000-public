@@ -1,3 +1,10 @@
+<!-- archive-repo:deprecation-notice:start -->
+> [!WARNING]
+> **Deprecated**
+>
+> This fork has served its purpose. No further improvements are planned.
+<!-- archive-repo:deprecation-notice:end -->
+
 <p align="center">
   <!-- repo-tagline:start -->
   <strong>🕹️ Debug and profile Amiga, Neo Geo, and Mega Drive games 🔍</strong>
